@@ -10,8 +10,11 @@ For i = 1 To 50
 Next
 
 
-MsgBox "kamil kamil dis gros nez   4 fois d'affilé", 64, "Message"
+MsgBox "kamil dis gros nez 4 fois d'affilé je t'écoute", vbSystemModal + vbInformation, "Message"
 
 
 voix.Speak "kamil sale nez gros"
+  voix.Speak "kamil sale nez gros"
+  voix.Speak "kamil sale nez gros"
+    voix.Speak "kamil sale nez gros"
   loop
